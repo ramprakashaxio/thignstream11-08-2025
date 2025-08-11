@@ -1,0 +1,4 @@
+<map id="Supported UDP modems" name="Supported UDP modems">
+<area shape="rect" id="Node000002" href="$group__udp.html" title="A modem driver (implemented as a ThingstreamTransport instance) that supports both USSD and UDP commu..." alt="" coords="5,4,184,44"/>
+<area shape="rect" id="Node000001" title="UDP modem initialisation routines. For other modems please contact services&#45;support@u&#45;blox...." alt="" coords="232,11,413,37"/>
+</map>

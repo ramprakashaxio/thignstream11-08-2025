@@ -1,0 +1,35 @@
+div.contents, div.title {
+    margin-bottom: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 960px;
+}
+
+div.contents {
+    padding: 12px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+div.fragment {
+    padding: 4px 6px;
+}
+
+code {
+    padding: 0px 5px;
+    background-color: #F0F0F0;
+}
+
+#projectlogo
+{
+    vertical-align: middle;
+}
+
+#projectlogo img
+{
+    margin-bottom: 5px;
+    margin-top: 5px;
+    margin-left: 5px;
+    margin-right: 5px;
+    width: 150px;
+}

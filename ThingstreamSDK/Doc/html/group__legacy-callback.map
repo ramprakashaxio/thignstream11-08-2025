@@ -1,0 +1,5 @@
+<map id="Deprecated set&#45;callback routines" name="Deprecated set&#45;callback routines">
+<area shape="rect" id="Node000002" href="$group__legacy-appCallback.html" title="APIs to set/clear callbacks that will be called when the server sends the Client messages or topic na..." alt="" coords="235,5,397,30"/>
+<area shape="rect" id="Node000001" title="Deprecated APIs to set and clear application and modem callbacks" alt="" coords="6,23,186,63"/>
+<area shape="rect" id="Node000003" href="$group__legacy-modemCallback.html" title="APIs to set/clear callbacks that will be called when the modem transport layer receives unexpected re..." alt="" coords="251,54,381,79"/>
+</map>

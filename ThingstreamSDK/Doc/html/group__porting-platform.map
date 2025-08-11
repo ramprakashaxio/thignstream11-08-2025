@@ -1,0 +1,4 @@
+<map id="Platform functions" name="Platform functions">
+<area shape="rect" id="Node000002" href="$group__porting.html" title="The Thingstream SDK defines a small number of functions to be provided by the platform." alt="" coords="6,4,199,44"/>
+<area shape="rect" id="Node000001" title="Porting functions implemented by the target for use by the SDK." alt="" coords="249,11,391,37"/>
+</map>
